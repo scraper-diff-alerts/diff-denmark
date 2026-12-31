@@ -1,0 +1,159 @@
+Tazer 250 SC - Produktoplysninger - Middeldatabasen
+Middeldatabasen
+
+Produktoplysninger
+Tazer 250 SC
+Svampemiddel
+Almene oplysninger
+Godkendelse
+Sikkerhed
+Transport
+Yderligere oplysninger
+Bemærk
+Oplysningerne nedenfor er baseret på informationer indhentet fra Miljøstyrelsen, kemikaliefirmaerne, grovvarebranchen mv. Trods udvist omhu under dataindsamling og -inddatering, påtager SEGES Innovation, Planter & Miljø sig intet ansvar for oplysningernes korrekthed. Eventuelle fejl og tilføjelser bedes indrapporteret til konsulent Jens Erik Jensen, SEGES Innovation, Planter & Miljø.
+Læs altid etiketten grundigt før brug!
+Der vises kun begrænsede informationer, da firmaet ikke har ønsket at bidrage økonomisk til vedligeholdelse af detaljerede informationer for dette produkt i Middeldatabasen. Kontakt venligst firmaet direkte, hvis du har behov for yderligere information om produktet.
+Almene oplysninger
+Registreringsindehaver
+D-50670 KölnTlf: Fax: Mail: ','Nufarm Deutschland GmbH'); return true;" onmouseout="nd(); return true;" href="Http://www.nufarm.com" target="_new"Nufarm Deutschland GmbH
+Distributør
+D-50670 KölnTlf: Fax: Mail: ','Nufarm Deutschland GmbH'); return true;" onmouseout="nd(); return true;" href="Http://www.nufarm.com" target="_new"Nufarm Deutschland GmbH
+Anvendes indenfor
+Frilandsgartneri, Landbrug
+Brugergruppe
+Dette plantebeskyttelsesmiddel må kun købes af professionelle og anvendes erhvervsmæssigt og kræver gyldig autorisation.
+Pris&nbsp(senest opdateret)
+Ingen oplysninger
+Formulering
+Suspensionskoncentrat
+Status
+Markedsført
+Indhold af aktivstoffer
+250 g/l
+azoxystrobin
+Behandlingsindeks:
+Afgrøde
+1 BI
+BI pr. enhed
+Andre frø
+1,00 l/ha
+1,00 BI/l
+Kartofler
+1,00 l/ha
+1,00 BI/l
+Roer
+1,00 l/ha
+1,00 BI/l
+Vinterraps
+1,00 l/ha
+1,00 BI/l
+Vintersæd
+1,00 l/ha
+1,00 BI/l
+Vårraps
+1,00 l/ha
+1,00 BI/l
+Vårsæd
+1,00 l/ha
+1,00 BI/l
+Ærter
+1,00 l/ha
+1,00 BI/l
+
+Pesticidbelastning:
+Indikator
+1 B
+B pr. enhed
+Sundhed
+0,0000 l/ha
+0,0000 B/l
+Miljøadfærd
+2,40 l/ha
+0,416 B/l
+Miljøeffekt
+19,4 l/ha
+0,0515 B/l
+I alt
+2,14 l/ha
+0,468 B/l
+
+Pesticidafgift: 71 kr. pr. l
+Godkendelse
+Registreringsnummer
+347-34
+Miljøstyrelsens godkendelse
+Må kun anvendes til svampebekæmpelse i korn, gulerødder, sukkerroer, rødbeder, pastinakker, vinter- og vårraps, ærter med bælg, ærter (tørrede) og kartofler.
+Behandlingsfrist
+Må i gulerødder, pastinakker, sukkerroer, rødbeder og ærter med bælg ikke anvendes senere end 14 dage før høst.
+Må i korn og ærter (tørrede) ikke anvendes senere end 35 dage før høst.
+Må i vinter- og vårraps ikke anvendes senere end 21 dage før høst.
+Må i kartofler ikke anvendes senere end 7 dage før høst.
+Forbehold
+Brugsanvisningen skal følges for ikke at bringe menneskers sundhed og miljøet i fare (EUH401).
+Brugsanvisningens angivelser skal overholdes.
+Sprøjteførere skal anvende arbejdstøj (langærmet overdel og bukser) ved blanding, påfyldning og udbringning.
+Ved håndtering af behandlede afgrøder skal der anvendes arbejdstøj (langærmet overdel og bukser).
+Undgå forurening af vandmiljøet med produktet eller med beholdere, der har indeholdt produktet. Rens ikke sprøjteudstyr nær
+overfladevand (SP 1).
+Opbevares utilgængeligt for børn (P102).
+Må ikke opbevares sammen med fødevarer, drikkevarer og foderstoffer.
+Midlet må kun opbevares i originalemballagen.
+Afstand til vandløb
+Må ikke anvendes nærmere end 10 meter fra vandmiljøet (vandløb, søer mv.) for at beskytte organismer, der lever i vand (SPe3).
+Afstand til §3-områder
+Ingen oplysninger
+Afstand til veje, beboelse mv.
+Må ikke anvendes nærmere end 2 meter fra veje, boliger, institutioner og offentlige arealer for at beskytte beboere og forbipasserende.
+Godkendelsestype(r) og -interval
+Type
+Fra
+Til
+Tekst
+HavreKartoflerMark&#230;rterPastinakRugR&#248;dbederSukkerroerTriticaleVinterbygVinterhvedeVinterrapsV&#229;rbygV&#229;rhvedeV&#229;rraps&#198;rter med b&#230;lg&#198;rter til modenhed','Godkendt til'); return true;" onmouseout="nd(); return true;"
+Godkendt
+
+Zonegodkendelse af Tazer 250 SC (CA2702), reg.nr. 347-34
+Sikkerhed
+Fareklasse
+GHS09
+Miljøfarlig
+
+Signalord: ADVARSEL
+Bifare
+Ikke farlig
+
+Risiko- og sikkerhedssætninger
+Kode
+Tekst
+EUH208
+Indeholder 1,2-benzisothiazolin-3-one (BIT). Kan udløse allergisk reaktion.
+EUH401
+Brugsanvisningen skal følges for ikke at bringe menneskers sundhed og miljøet i fare.
+H410
+Meget giftig med langvarige virkninger for vandlevende organismer.
+P102
+Opbevares utilgængeligt for børn.
+P391
+Udslip opsamles.
+P501
+Indholdet/beholderen bortskaffes i overensstemmelse med kommunale regler for affaldshåndtering.
+Transport
+UN-nr.
+Ingen oplysninger
+RID_ADR
+Ingen oplysninger
+IMDG
+Ingen oplysninger
+IATA
+Ingen oplysninger
+Yderligere oplysninger
+Etikette oplysninger
+Tazer 250 SC
+Sikkerhedsdatablad
+Tazer 250 SC
+
+Ophavsret: Middeldatabasen (www.middeldatabasen.dk) er ejet af SEGES Innovation og omfattet af dansk lov om ophavsret. Det er tilladt at citere – i begrænset omfang- fra Middeldatabasen, såfremt der er tydelig kildeangivelse. Det er ikke tilladt at benytte Middeldatabasens indhold som helt eller delvist grundlag for andre IT-ydelser uden tilladelse fra SEGES Innovation.
+
+
+
+PDF LINK: https://middeldatabasenpdf.dlbr.dk/etikette/Tazer_250_SC_347-34_Godkendt_Etikette_20260710.pdf
